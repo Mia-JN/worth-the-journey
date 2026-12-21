@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Worth the Journey | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <p class="site-name">Worth the Journey</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="guide.html">Travel Guide</a>
+        </nav>
+
+    </header>
+
+    <main>
+        <section class="introduction">
+            <h1>Five Places Worth the Journey</h1>
+            <p>Traveling is more than visiting new places. It is an opportunity to discover different cultures, experience new lifestyles, and create lasting memories.</p>
+            <p>Explore five destinations around the world and find the journey that is right for you.</p>
+        </section>
+        
+        <section class="destinations">
+            <h2>Explore the Destinations</h2>
+            <div class="destination-grid">
+                <article>
+                    <img src="images/tokyo-1.jpg" srcset="images/tokyo-1.jpg 1x, images/tokyo-2x.jpg 2x"
+                    width="600" height="400"
+                    alt="Tokyo Tower overlooking the city skyline">
+                    <h3>Tokyo, Japan</h3>
+                    <p>Discover the contrast between modern city life and traditional Japanese culture, from lively streets to peaceful temples.</p>
+                    <a href="destinations.html#tokyo">Explore Tokyo</a>
+                </article>
+               
+                <article>
+                    <img src="images/sydney-1.jpg" srcset="images/sydney-1.jpg 1x, images/sydney-2x.jpg 2x"
+                    width="600" height="400"
+                    alt="Sydney Opera House and Harbour Bridge">
+                    <h3>Sydney, Australia</h3>
+                    <p>Experience a vibrant coastal city with beautiful beaches, famous architecture, and a relaxed outdoor lifestyle.</p>
+                    <a href="destinations.html#sydney">Explore Sydney</a>
+                 </article>
+
+                <article>
+                    <img src="images/paris-1.jpg" srcset="images/paris-1.jpg 1x, images/paris-2x.jpg 2x"
+                    width="600" height="400"
+                    alt="The illuminated Eiffel Tower at night">
+                    <h3>Paris, France</h3>
+                    <p>Explore a city known for its art, fashion, architecture, and charming cafes.</p>
+                    <a href="destinations.html#paris">Explore Paris</a>
+                </article>
+
+                <article>
+                    <img src="images/london-1.jpg" srcset="images/london-1.jpg 1x, images/london-2x.jpg 2x"
+                    width="600" height="400"
+                    alt="Big Ben and the Houses of Parliament at sunset">
+                    <h3>London, United Kingdom</h3>
+                    <p>Discover a combination of British history, diverse cultures, world-famous museums, and modern urban life.</p>
+                    <a href="destinations.html#london">Explore London</a>
+                </article>
+
+                <article>
+                    <img src="images/hawaii-1.jpg" srcset="images/hawaii-1.jpg 1x, images/hawaii-2x.jpg 2x"
+                    width="600" height="400"
+                    alt="A sandy beach with palm trees and blue ocean in Hawaii">
+                    <h3>Hawaii, United States</h3>
+                    <p>Escape to tropical beaches, explore volcanic landscapes, and enjoy the beauty of island life.</p>
+                    <a href="destinations.html#hawaii">Explore Hawaii</a>
+                </article>
+            </div>
+        </section>
+        <section class="recommendation">
+            <h2>Where Should You Go Next?</h2>
+            <p>Choose a keyword that describes your ideal trip.</p>
+            <div class="keywords">
+                <button id="ocean" type="button">Ocean</button>
+                <button id="history" type="button">History</button>
+                <button id="city" type="button">City Vibe</button>
+                <button id="art" type="button">Art</button>
+                 <button id="chill" type="button">Chill</button>
+                </div>
+                <div id="result">
+                    <h3 id="result-title" role="status"></h3>
+                </div>
+                <button id="reset-button" type="button">Reset</button>
+        </section>
+                
+    </main>
+
+    <footer>
+        <p>Worth the Journey | Designed by Mia Yue</p>
+        <p><a href="guide.html#credits">Media Credits</a></p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+
+</html>

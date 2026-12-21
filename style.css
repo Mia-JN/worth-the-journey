@@ -1,0 +1,303 @@
+@font-face {
+    font-family: "Playfair Display";
+    src: url("fonts/PlayfairDisplay.ttf");
+}
+body {
+    background-color: #F5F5F5;
+    color: #1A1A1A;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+h1, h2, h3 {
+    font-family: "Playfair Display", Georgia, serif;
+}
+h1 {
+    font-size: 48px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+a:link {
+    color: #1A1A1A;
+}
+
+a:visited {
+    color: #555555;
+}
+
+a:hover {
+    color: #444444;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #000000;
+}
+
+header {
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 1px solid #D9D9D9;
+}
+.site-name {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.introduction {
+    text-align: center;
+    max-width: 800px;
+    margin: 50px auto;
+}
+
+.destinations {
+    margin-bottom: 60px;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.destination-grid article {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border: 1px solid #D9D9D9;
+}
+
+.destination-grid img {
+    width: 100%;
+    height: auto;
+}
+
+.recommendation {
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 40px;
+    margin: 50px 0;
+}
+
+.keywords {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+button {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+    padding: 10px 18px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #D9D9D9;
+    color: #1A1A1A;
+}
+
+#find-button {
+    background-color: #FFFFFF;
+    color: #1A1A1A;
+}
+
+#selection {
+    color: #D9D9D9;
+}
+
+#result {
+    display: none;
+    margin-top: 30px;
+}
+
+#result-title {
+    font-size: 40px;
+}
+footer {
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #D9D9D9;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recommendation {
+        padding: 20px;
+    }
+
+}
+.destination-nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 25px;
+    border-top: 1px solid #cccccc;
+    border-bottom: 1px solid #cccccc;
+    margin-bottom: 50px;
+}
+
+.destination-nav a {
+    font-size: 18px;
+}
+
+.destination-detail {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    padding: 40px 0;
+    border-bottom: 1px solid #cccccc;
+    margin-bottom: 30px;
+}
+
+.destination-detail img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+.destination-text h2 {
+    font-size: 36px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.destination-text .destination-subtitle {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 20px;
+    color: #555555;
+}
+
+.destination-text p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.destination-text h3 {
+    font-size: 22px;
+    margin-top: 30px;
+}
+
+.destination-text ul {
+    padding-left: 20px;
+}
+
+.destination-text li {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.destination-text a {
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    .destination-detail {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .destination-detail img {
+        max-width: 100%;
+    }
+
+    .destination-nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .destination-text h2 {
+        font-size: 28px;
+    }
+}
+.credits {
+    border-top: 1px solid #D9D9D9;
+    padding: 30px 0;
+    margin-top: 40px;
+}
+
+.credits p {
+    font-size: 14px;
+}
+/* AI helped fix the horizontal overflow issue by making the video responsive on mobile devices, and also set it to center when browsing. */
+video {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    margin: 0 auto;
+}
